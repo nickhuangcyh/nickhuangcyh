@@ -44,11 +44,11 @@
 ### Latest Blog Posts 📔
 
 <!-- BLOG-POST-LIST:START -->
+- [Stop Writing Toys with Vibe Coding: Implementing a Go Game via SDD and SpecKit to Eliminate AI Hallucinations](https://nickhuangcyh.github.io/blog/ai/software%20engineering/speckit-sdd-go-game/)
 - [gRPC Concepts and Implementation &lpar;Go &amp;amp; Python&rpar; - Building High-Performance Microservices](https://nickhuangcyh.github.io/blog/backend%20development/grpc-introduction-for-micro-service/)
 - [Building an AI Code Review Agent from Scratch: Simultaneously Boosting Team Efficiency and Code Quality](https://nickhuangcyh.github.io/blog/ai/software%20engineering/building-ai-code-review-agent/)
 - [DevFest 2025 Notes: Developer Evolution in the Age of AI Agents](https://nickhuangcyh.github.io/blog/conference/devfest-2025-notes/)
 - [Claude Code Complete Tutorial: 30+ Practical Tips to Boost AI Development Efficiency【2025 Latest】](https://nickhuangcyh.github.io/blog/ai%20development%20tools/claude-code-tips-and-best-practices/)
-- [🤖 AI Agent Series &lpar;Part 1&rpar;: Understanding the Core Interaction Logic of LLM, RAG, and MCP](https://nickhuangcyh.github.io/blog/ai/machine-learning/developer-tools/programming/intro-to-ai-agents-mcp-rag-llm/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
