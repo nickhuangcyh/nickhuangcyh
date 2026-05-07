@@ -1,9 +1,6 @@
 name: Latest YouTube Videos
 on:
-  schedule:
-    # Runs every day, on the day
-    - cron: "* 0 * * *"
-  workflow_dispatch:
+  workflow_dispatch: # Manual trigger only, disabled due to YouTube RSS 404 issues
 
 jobs:
   update-readme-with-youtube:
