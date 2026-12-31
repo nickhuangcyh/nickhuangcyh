@@ -48,11 +48,11 @@
 ### Latest Blog Posts 📔
 
 <!-- BLOG-POST-LIST:START -->
+- [When Vibe Coding Gets Superpowers: A Deep Dive into Fully Automated Precision Development, Building 2048 as a Case Study](https://nickhuangcyh.github.io/blog/ai/software%20engineering/superpowers-sdd-2048-game/)
+- [Beyond Vibe Coding’s Architectural Chaos: Building an SEC Tracker with OpenSpec’s ‘Artifact-Driven’ Workflow, Turning AI into Your Senior Architect](https://nickhuangcyh.github.io/blog/ai/software%20engineering/openspec-sdd-insider-tracker/)
 - [Stop Writing Toys with Vibe Coding: Implementing a Go Game via SDD and SpecKit to Eliminate AI Hallucinations](https://nickhuangcyh.github.io/blog/ai/software%20engineering/speckit-sdd-go-game/)
 - [gRPC Concepts and Implementation &lpar;Go &amp;amp; Python&rpar; - Building High-Performance Microservices](https://nickhuangcyh.github.io/blog/backend%20development/grpc-introduction-for-micro-service/)
 - [Building an AI Code Review Agent from Scratch: Simultaneously Boosting Team Efficiency and Code Quality](https://nickhuangcyh.github.io/blog/ai/software%20engineering/building-ai-code-review-agent/)
-- [DevFest 2025 Notes: Developer Evolution in the Age of AI Agents](https://nickhuangcyh.github.io/blog/conference/devfest-2025-notes/)
-- [Claude Code Complete Tutorial: 30+ Practical Tips to Boost AI Development Efficiency【2025 Latest】](https://nickhuangcyh.github.io/blog/ai%20development%20tools/claude-code-tips-and-best-practices/)
 <!-- BLOG-POST-LIST:END -->
 
 <!---
