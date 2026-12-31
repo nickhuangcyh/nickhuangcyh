@@ -1,21 +1,23 @@
 ## Hi there, I'm Nick
 
-### I am a Software Engineer
+### Tech Lead | AI Agents & Mobile (iOS / Android)
 
 ---
 
-- 📱 I'm a Mobile(iOS/Android) developer
-- 📚 I like to learn new things
-- 🤖 I love to automate routine things
+- 🤖 I lead the adoption of AI agent workflows across development, code review, and deployment
+- 🔧 I build agent tools for CI/CD, automated code review, and quality gates
+- 📚 I designed a RAG knowledge assistant with semantic chunking, vector embeddings, and re-ranking
+- 📱 I come from iOS and Android development, and brought the Model Context Protocol (MCP) to embedded Android devices
 - 🌎 I want to create something that makes the world better
 
 ---
 
 ### Connect with me 📒 :
 
-[<img align="left" alt="Linkedin" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" style="padding-right:10px;" />][linkedin]
-[<img align="left" alt="Twitter" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/twitter/twitter-original.svg" style="padding-right:10px;" />][twitter]
+[<img align="left" alt="LinkedIn" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" style="padding-right:10px;" />][linkedin]
+[<img align="left" alt="X" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/twitter/twitter-original.svg" style="padding-right:10px;" />][twitter]
 [<img align="left" alt="Instagram" width="26px" src="https://is4-ssl.mzstatic.com/image/thumb/Purple126/v4/0b/fc/04/0bfc04bc-8359-446b-5953-6b8a19858e9c/Prod-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/492x0w.webp" style="padding-right:10px;" />][instagram]
+[<img align="left" alt="YouTube" width="26px" src="https://cdn.simpleicons.org/youtube/FF0000" style="padding-right:10px;" />][youtube]
 [<img align="left" alt="Website" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" style="padding-right:10px;" />][website]
 [<img align="left" alt="Email" width="26px" src="https://cdn-icons-png.flaticon.com/512/281/281769.png" style="padding-right:10px;" />][email]
 
@@ -27,7 +29,7 @@
 
 [<img align="left" alt="Swift" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" style="padding-right:10px;" />][swift]
 [<img align="left" alt="Objective-C" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/objectivec/objectivec-plain.svg" style="padding-right:10px;" />][objc]
-[<img align="left" alt="XCode" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xcode/xcode-original.svg" style="padding-right:10px;" />][xcode]
+[<img align="left" alt="Xcode" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xcode/xcode-original.svg" style="padding-right:10px;" />][xcode]
 
 [<img align="left" alt="Kotlin" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" style="padding-right:10px;" />][kotlin]
 [<img align="left" alt="Java" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" style="padding-right:10px;" />][java]
@@ -36,6 +38,8 @@
 [<img align="left" alt="Git" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" style="padding-right:10px;" />][git]
 [<img align="left" alt="Docker" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" style="padding-right:10px;" />][docker]
 [<img align="left" alt="Jenkins" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" style="padding-right:10px;" />][jenkins]
+[<img align="left" alt="GitHub" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" style="padding-right:10px;" />][github]
+[<img align="left" alt="SonarQube" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sonarqube/sonarqube-original.svg" style="padding-right:10px;" />][sonarqube]
 
 <br />
 
@@ -51,37 +55,15 @@
 - [Claude Code Complete Tutorial: 30+ Practical Tips to Boost AI Development Efficiency【2025 Latest】](https://nickhuangcyh.github.io/blog/ai%20development%20tools/claude-code-tips-and-best-practices/)
 <!-- BLOG-POST-LIST:END -->
 
----
-
-### Latest YouTube Videos 📺
-
-<!-- YOUTUBE:START  --><table><tr><td><a href="https://www.youtube.com/shorts/uOAMAnrC9x8"><img width="140px" src="https://i.ytimg.com/vi/uOAMAnrC9x8/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/uOAMAnrC9x8">Cheesy Tuna Tomato Rice in One Pot! 😍🍅🧀 #lazycook #speedcook #ricecookerhack #cheesyrice #shorts</a><br/>Jun 29, 2025</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/watch?v=xE9YXjH9qug"><img width="140px" src="https://i.ytimg.com/vi/xE9YXjH9qug/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=xE9YXjH9qug">Cheesy Tuna Tomato Rice in One Pot! 😍🍅🧀 #lazycook #speedcook #ricecookerhack #cheesyrice</a><br/>Jun 29, 2025</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/watch?v=qve8liX-1Fo"><img width="140px" src="https://i.ytimg.com/vi/qve8liX-1Fo/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=qve8liX-1Fo">Google Pixel 9a Unboxing in 30 Seconds! 🚀 #unboxing #pixel9a #androidphone</a><br/>Jun 28, 2025</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/shorts/KnJgcbVjBPA"><img width="140px" src="https://i.ytimg.com/vi/KnJgcbVjBPA/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/KnJgcbVjBPA">Google Pixel 9a Unboxing in 30 Seconds! 🚀 #unboxing #pixel9a #androidphone</a><br/>Jun 28, 2025</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/shorts/dZqXtNyrjvM"><img width="140px" src="https://i.ytimg.com/vi/dZqXtNyrjvM/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/dZqXtNyrjvM">Snoozed 3 Times Before My First Half Marathon?! #marathon #life</a><br/>May 1, 2025</td></tr></table>
-<!-- YOUTUBE:END  -->
-
----
-
-### GitHub Stats 👨🏻‍💻
-
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=nickhuangcyh&show_icons=true&theme=solarized-dark)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nickhuangcyh&layout=compact&theme=solarized-dark)](https://github.com/anuraghazra/github-readme-stats)
-
 <!---
 nickhuangcyh/nickhuangcyh is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
 
-[linkedin]: https://www.linkedin.com/in/nick-huang-5485b315a/
-[twitter]: https://twitter.com/nickhuangcyh
+[linkedin]: https://www.linkedin.com/in/nickhuangcyh/
+[twitter]: https://x.com/nickhuangcyh
 [instagram]: https://www.instagram.com/nickhuangcyh/
+[youtube]: https://www.youtube.com/channel/UC6Dnl0rB-HAhfL2XWRIZXmg
 [website]: https://nickhuangcyh.github.io
 [email]: mailto:nick25932219@gmail.com
 [swift]: https://docs.swift.org/swift-book/
@@ -93,3 +75,5 @@ You can click the Preview link to take a look at your changes.
 [git]: https://git-scm.com/
 [docker]: https://www.docker.com/
 [jenkins]: https://www.jenkins.io/
+[github]: https://github.com/
+[sonarqube]: https://www.sonarsource.com/products/sonarqube/
