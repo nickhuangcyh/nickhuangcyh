@@ -63,7 +63,7 @@ You can click the Preview link to take a look at your changes.
 [linkedin]: https://www.linkedin.com/in/nickhuangcyh/
 [twitter]: https://x.com/nickhuangcyh
 [instagram]: https://www.instagram.com/nickhuangcyh/
-[youtube]: https://www.youtube.com/channel/UC6Dnl0rB-HAhfL2XWRIZXmg
+[youtube]: https://www.youtube.com/@nickhuangcyh
 [website]: https://nickhuangcyh.github.io
 [email]: mailto:nick25932219@gmail.com
 [swift]: https://docs.swift.org/swift-book/
